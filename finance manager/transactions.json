@@ -1,0 +1,20 @@
+{
+    "snk": [
+        {
+            "id": 1,
+            "type": "Income",
+            "category": "Salary",
+            "amount": 50000.0,
+            "description": "salary with incentive",
+            "date": "2025-11-29"
+        },
+        {
+            "id": 2,
+            "type": "Expense",
+            "category": "Food",
+            "amount": 500.0,
+            "description": "briyani",
+            "date": "2025-11-29"
+        }
+    ]
+}

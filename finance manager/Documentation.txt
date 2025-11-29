@@ -1,0 +1,135 @@
+# Personal Finance Manager
+## User Manual
+
+---
+
+## Installation
+
+1. Install Python 3.6 or higher
+2. Place all files in one folder
+3. Open terminal in that folder
+4. Ready to use
+
+---
+
+## Module 1: User Authentication
+
+**Start:** 'python module1_auth.py'
+
+**Functions:**
+- Register new user
+- Login to account
+- Logout
+
+---
+
+## Module 2: Transaction Management
+
+**Start:** 'python module2_transactions.py'
+
+**Functions:**
+- Add income
+- Add expense
+- View transactions
+- Update transaction
+- Delete transaction
+
+**Categories:**
+- Income: Salary, Freelance, Business, Investment, Other
+- Expense: Food, Rent, Transportation, Utilities, Entertainment, Other
+
+---
+
+## Module 3: Financial Reports
+
+**Start:** 'python module3_reports.py'
+
+**Functions:**
+- Monthly report
+- Yearly report
+- Overall summary
+
+**Shows:**
+- Total income
+- Total expenses
+- Savings
+
+---
+
+## Module 4: Budgeting
+
+**Start:** 'python module4_budget.py'
+
+**Functions:**
+- Set monthly budget
+- View budgets
+- Check budget status
+- Get notifications when budget exceeded
+
+---
+
+## Module 5: Data Management
+
+**Start:** 'python module5_database.py'
+
+**Functions:**
+- Backup database
+- Restore database
+
+**Data Storage:**
+- SQLite database
+- Automatic file creation
+
+---
+
+## Testing
+
+**Start:** 'python test_module.py'
+
+**Tests:**
+- User authentication
+- Transactions
+- Reports
+- Budgets
+- Database
+
+---
+
+## Date Format
+
+- Full date: YYYY-MM-DD
+- Month: YYYY-MM
+- Year: YYYY
+
+---
+
+## Quick Commands
+
+```
+python module1_auth.py          # User accounts
+python module2_transactions.py  # Add income/expenses
+python module3_reports.py       # View reports
+python module4_budget.py        # Manage budgets
+python module5_database.py      # Backup/restore
+python test_module.py           # Run tests
+```
+
+---
+
+## Troubleshooting
+
+| Problem | Solution |
+
+ Invalid date - Use YYYY-MM-DD format 
+ Invalid category - Enter number, not name 
+ No transactions - Add transactions first 
+ No backups - Create backup first 
+
+---
+
+##  Note
+
+- All files must be in same folder
+- Do not edit data files manually
+- Create regular backups
+- Use correct date format
